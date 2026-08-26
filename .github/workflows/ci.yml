@@ -19,7 +19,7 @@ jobs:
           node-version: '18'
 
       - name: Instalar Dependências
-        run: npm ci
+        run: npm install
 
       - name: Executar Testes Unitários
         run: npm test -- --watchAll=false
