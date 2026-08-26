@@ -23,6 +23,8 @@ jobs:
 
       - name: Executar Testes Unitários
         run: npm test -- --watchAll=false
+        env:
+          CI: true
 
       - name: Compilar Projeto (Build)
         run: npm run build
